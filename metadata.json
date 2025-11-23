@@ -1,0 +1,7 @@
+{
+  "name": "LinkGenie - AI LinkedIn Creator",
+  "description": "A professional AI-powered platform to generate, schedule, and analyze LinkedIn content using Google Gemini models.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
